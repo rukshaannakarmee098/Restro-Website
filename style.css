@@ -1,0 +1,23 @@
+/*
+Theme Name: LearnWP Restaurant Theme
+Theme URI: http://example.com/
+Author: Antigravity
+Author URI: http://example.com/
+Description: A custom WordPress theme for a restaurant, built with Tailwind CSS.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: learnwp-theme
+ */
+
+.rounded-curved-1 {
+    border-radius: 60px 10px 60px 10px;
+}
+
+.rounded-curved-2 {
+    border-radius: 10px 60px 10px 60px;
+}
+
+.border-huge {
+    border-width: 12px;
+}
